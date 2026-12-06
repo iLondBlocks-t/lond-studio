@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lond Studio | لوند ستوديو</title>
+<meta name="description" content="Lond Studio: games, animated shorts and Minecraft mods. ألعاب، مقاطع أنيميشن ومودات ماينكرافت.">
+<meta name="theme-color" content="#0b0b10">
+<style>
+:root{--bg:#0b0b10;--card:#14141c;--line:#262634;--tx:#f2f1ee;--mut:#9a9aab;--a:#ff5a36;--b:#ffb347}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,11,16,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-weight:800;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;color:#0b0b10;font-style:normal;font-weight:900;font-size:15px}
+nav{display:none;gap:22px;color:var(--mut);font-size:15px}
+nav a:hover{color:var(--tx)}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.hero{position:relative;padding:72px 0 64px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20% -10% auto auto;width:520px;height:520px;background:radial-gradient(circle,rgba(255,90,54,.28),transparent 65%);pointer-events:none}
+.hero:after{content:"";position:absolute;inset:auto auto -30% -10%;width:460px;height:460px;background:radial-gradient(circle,rgba(255,179,71,.14),transparent 65%);pointer-events:none}
+.tag{display:inline-block;color:var(--b);border:1px solid rgba(255,179,71,.4);border-radius:999px;padding:3px 12px;font-size:13px;margin-bottom:18px}
+h1{font-size:clamp(38px,9vw,76px);line-height:1.08;font-weight:900;max-width:14ch}
+h1 .g{background:linear-gradient(120deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:46ch;margin:18px 0 28px;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:12px 24px;border-radius:12px;font-weight:700;border:1px solid var(--line)}
+.btn.p{background:linear-gradient(120deg,var(--a),var(--b));color:#0b0b10;border:0}
+.btn:hover{transform:translateY(-2px);transition:.2s}
+section{padding:56px 0}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:28px}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:#3a3a50}
+.art{height:150px;position:relative;overflow:hidden}
+.a1{background:linear-gradient(160deg,#2a0f0a,#7a1d12 55%,#ff5a36)}
+.a1:before{content:"";position:absolute;width:6px;height:120%;left:55%;top:-10%;background:#fff;transform:rotate(28deg);box-shadow:0 0 30px 6px rgba(255,200,150,.7)}
+.a2{background:linear-gradient(160deg,#0a1f2a,#134e66 55%,#35c4e0)}
+.a2:before{content:"";position:absolute;width:90px;height:90px;border-radius:50%;left:30%;top:30%;border:8px solid rgba(255,255,255,.85);box-shadow:inset 0 0 30px rgba(255,255,255,.4)}
+.a3{background:linear-gradient(160deg,#1c0f2e,#4b2a85 55%,#b07cff)}
+.a3:before{content:"";position:absolute;left:20%;top:20%;width:110px;height:110px;background:rgba(255,255,255,.14);border-radius:12px;transform:rotate(12deg);box-shadow:60px 40px 0 rgba(255,255,255,.1)}
+.a4{background:linear-gradient(160deg,#10200f,#2f6b1f 55%,#8fd14f);image-rendering:pixelated}
+.a4:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.18) 50%,transparent 0) 0 0/28px 28px,linear-gradient(rgba(0,0,0,.18) 50%,transparent 0) 0 0/28px 28px}
+.a5{background:linear-gradient(160deg,#1a1a1a,#444 55%,#e9e9e9)}
+.a5:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(0,0,0,.35) 0 2px,transparent 2px 9px)}
+.a6{background:linear-gradient(160deg,#2a210a,#8a6a14 55%,#ffd36a)}
+.a6:before{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);border-left:90px solid transparent;border-right:90px solid transparent;border-bottom:120px solid rgba(0,0,0,.45)}
+.body{padding:18px 20px 22px}
+.kind{font-size:12px;color:var(--b);letter-spacing:.8px;text-transform:uppercase}
+.card h3{font-size:21px;margin:4px 0 6px}
+.card p{color:var(--mut);font-size:15px}
+.chip{display:inline-block;margin-top:12px;font-size:13px;padding:3px 11px;border-radius:999px;background:#1f1f2b;color:var(--mut)}
+.chip.live{background:rgba(255,90,54,.14);color:var(--a)}
+.about{display:grid;gap:22px}
+.stat{display:flex;gap:28px;flex-wrap:wrap;margin-top:8px}
+.stat b{display:block;font-size:34px;background:linear-gradient(120deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--mut);font-size:14px}
+.steps{counter-reset:s;display:grid;gap:14px}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 18px;position:relative}
+.steps div:before{counter-increment:s;content:"0" counter(s);color:var(--a);font-weight:900;margin-inline-end:10px}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mut);font-size:14px}
+.fl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+[data-en]{display:none}
+html[lang=en] [data-en]{display:revert}
+html[lang=en] [data-ar]{display:none}
+@media(min-width:720px){nav{display:flex}.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1.2fr 1fr}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
+.reveal{animation:up .6s ease both}@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.reveal{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><i>L</i><span>LOND STUDIO</span></a>
+<nav><a href="#work"><span data-ar>أعمالنا</span><span data-en>Work</span></a><a href="#about"><span data-ar>من نحن</span><span data-en>About</span></a><a href="#process"><span data-ar>كيف نشتغل</span><span data-en>Process</span></a></nav>
+<button class="lang" id="lang" aria-label="Language">EN</button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<span class="tag"><span data-ar>استوديو مستقل</span><span data-en>Independent studio</span></span>
+<h1><span data-ar>نصنع ألعاباً وعوالم <span class="g">تستحق أن تُعاش</span></span><span data-en>We build games and worlds <span class="g">worth living in</span></span></h1>
+<p><span data-ar>ألعاب أكشن، مقاطع أنيميشن قصيرة، ومودات ماينكرافت. كل مشروع يبدأ بفكرة ويخرج للناس جاهزاً للعب والمشاهدة.</span><span data-en>Action games, animated shorts and Minecraft mods. Every project starts as an idea and ships ready to play and watch.</span></p>
+<div class="btns"><a class="btn p" href="#work"><span data-ar>شاهد الأعمال</span><span data-en>See the work</span></a><a class="btn" href="https://github.com/iLondBlocks-t" target="_blank" rel="noopener">GitHub</a></div>
+</div></div>
+
+<section id="work"><div class="wrap">
+<h2><span data-ar>أعمالنا</span><span data-en>Our work</span></h2>
+<p class="sub"><span data-ar>مشاريع بنيناها من الصفر.</span><span data-en>Projects built from scratch.</span></p>
+<div class="grid">
+<a class="card reveal" href="https://github.com/iLondBlocks-t/duskblade" target="_blank" rel="noopener"><div class="art a1"></div><div class="body"><div class="kind"><span data-ar>لعبة</span><span data-en>Game</span></div><h3>Duskblade</h3><p><span data-ar>لعبة أكشن للأندرويد والويندوز: سيف، ظلال، ومعارك سريعة.</span><span data-en>An action game for Android and Windows: blades, shadows and fast fights.</span></p><span class="chip"><span data-ar>على GitHub</span><span data-en>On GitHub</span></span></div></a>
+<a class="card reveal" href="https://github.com/iLondBlocks-t/Brawl-Rogue" target="_blank" rel="noopener"><div class="art a2"></div><div class="body"><div class="kind"><span data-ar>لعبة</span><span data-en>Game</span></div><h3>Brawl Rogue</h3><p><span data-ar>لعبة قتال بنمط روغ لايك، كل جولة مختلفة.</span><span data-en>A roguelike brawler where every run plays differently.</span></p><span class="chip"><span data-ar>على GitHub</span><span data-en>On GitHub</span></span></div></a>
+<a class="card reveal" href="https://aura-ai.surge.sh" target="_blank" rel="noopener"><div class="art a3"></div><div class="body"><div class="kind"><span data-ar>تطبيق</span><span data-en>App</span></div><h3>AURA</h3><p><span data-ar>رفيق رقمي بمكالمة فيديو وواجهة عربية.</span><span data-en>A digital companion with video calls and an Arabic interface.</span></p><span class="chip live"><span data-ar>الموقع شغال</span><span data-en>Site is live</span></span></div></a>
+<div class="card reveal"><div class="art a4"></div><div class="body"><div class="kind"><span data-ar>مود</span><span data-en>Mod</span></div><h3>Horizon Replay</h3><p><span data-ar>نقل مود Replay لماينكرافت إلى إصدارات جديدة.</span><span data-en>Porting the Replay Mod for Minecraft to newer versions.</span></p><span class="chip"><span data-ar>قيد التطوير</span><span data-en>In development</span></span></div></div>
+<div class="card reveal"><div class="art a5"></div><div class="body"><div class="kind"><span data-ar>مانغا</span><span data-en>Manga short</span></div><h3><span data-ar>مانغا بسرد مصري</span><span data-en>Manga with Egyptian narration</span></h3><p><span data-ar>قصة مصورة من 7 صفحات بالأبيض والأسود مع تعليق صوتي وترجمة.</span><span data-en>A 7-page black and white story with voice-over and subtitles.</span></p><span class="chip"><span data-ar>فيديو عمودي</span><span data-en>Vertical video</span></span></div></div>
+<div class="card reveal"><div class="art a6"></div><div class="body"><div class="kind"><span data-ar>أنيميشن</span><span data-en>Animation</span></div><h3><span data-ar>مقاطع قصيرة</span><span data-en>Animated shorts</span></h3><p><span data-ar>إعلانات وفيديوهات أنيميشن بأساليب مختلفة، من الحبر إلى ثلاثي الأبعاد.</span><span data-en>Ads and animated videos in different styles, from ink to 3D.</span></p><span class="chip"><span data-ar>أعمال مستمرة</span><span data-en>Ongoing</span></span></div></div>
+</div></div></section>
+
+<section id="about"><div class="wrap about">
+<div><h2><span data-ar>من نحن</span><span data-en>About</span></h2>
+<p class="sub" style="margin-bottom:12px"><span data-ar>لوند ستوديو مشروع مستقل يجمع الألعاب والأنيميشن والمودات في مكان واحد. نبني بسرعة، نجرب كثيراً، ونحسّن حتى يصير الشيء يليق بالناس.</span><span data-en>Lond Studio is an independent project that brings games, animation and mods under one roof. We build fast, test a lot, and polish until it is worth people's time.</span></p>
+<div class="stat"><div><b>6</b><span><span data-ar>مشاريع</span><span data-en>projects</span></span></div><div><b>2</b><span><span data-ar>لغتان</span><span data-en>languages</span></span></div><div><b>1</b><span><span data-ar>استوديو</span><span data-en>studio</span></span></div></div></div>
+<div id="process" class="steps">
+<div><span data-ar>فكرة وقصة قصيرة</span><span data-en>An idea and a short story</span></div>
+<div><span data-ar>نموذج أولي يلعب بسرعة</span><span data-en>A prototype you can play fast</span></div>
+<div><span data-ar>اختبار وتحسين</span><span data-en>Test and refine</span></div>
+<div><span data-ar>نشر وتحديثات مستمرة</span><span data-en>Release and keep updating</span></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap fl"><span>© 2026 Lond Studio</span><span><a href="https://github.com/iLondBlocks-t" target="_blank" rel="noopener">github.com/iLondBlocks-t</a></span></div></footer>
+
+<script>
+(function(){
+var h=document.documentElement,b=document.getElementById('lang');
+function set(l){h.lang=l;h.dir=l==='ar'?'rtl':'ltr';b.textContent=l==='ar'?'EN':'عربي';try{localStorage.setItem('l',l)}catch(e){}}
+var s='ar';try{s=localStorage.getItem('l')||'ar'}catch(e){}
+set(s);b.onclick=function(){set(h.lang==='ar'?'en':'ar')};
+})();
+</script>
+</body>
+</html>
